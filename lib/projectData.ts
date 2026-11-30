@@ -1,3 +1,8 @@
+export interface ProjectImage {
+  path: string;
+  description?: string;
+}
+
 interface ProjectTypes {
   name: string;
   type: string[];
@@ -9,7 +14,7 @@ interface ProjectTypes {
   cert?: string; // Field only used for Ryzen AI Subtitles
   brief: string;
   description: string;
-  images?: string[];
+  images?: ProjectImage[];
 }
 
 export const projects: ProjectTypes[] = [
@@ -30,11 +35,26 @@ export const projects: ProjectTypes[] = [
     description: `Ounce-bt uses the Bumble bluetooth framework to emulate a Nintendo Switch controller to create a remote "local" gaming solution.
     `,
     images: [
-      "/projects/ouncebt/Homepage.png",
-      "/projects/ouncebt/MacroEditor.png",
-      "/projects/ouncebt/AppearanceEditor.png",
-      "/projects/ouncebt/PresetEditor.png",
-      "/projects/ouncebt/CompactHomepage.png",
+      {
+        path: "/projects/ouncebt/Homepage.png",
+        description: "Homepage v0.2",
+      },
+      {
+        path: "/projects/ouncebt/MacroEditor.png",
+        description: "Macro Editor",
+      },
+      {
+        path: "/projects/ouncebt/AppearanceEditor.png",
+        description: "Appearence Editor v0.2",
+      },
+      {
+        path: "/projects/ouncebt/PresetEditor.png",
+        description: "Preset Editor v0.2",
+      },
+      {
+        path: "/projects/ouncebt/CompactHomepage.png",
+        description: "Compact Homepage v0.2",
+      },
     ],
   },
   {
@@ -47,12 +67,12 @@ export const projects: ProjectTypes[] = [
     description: `EdGo is a local-first client for the Ed Discussion forum platform.
     `,
     images: [
-      "/projects/edgo/darkMode_course.jpg",
-      "/projects/edgo/darkMode_homepage.jpg",
-      "/projects/edgo/darkMode_question.jpg",
-      "/projects/edgo/lightMode_course.jpg",
-      "/projects/edgo/lightMode_homepage.jpg",
-      "/projects/edgo/lightMode_question.jpg",
+      { path: "/projects/edgo/darkMode_course.jpg", description: "" },
+      { path: "/projects/edgo/darkMode_homepage.jpg", description: "" },
+      { path: "/projects/edgo/darkMode_question.jpg", description: "" },
+      { path: "/projects/edgo/lightMode_course.jpg", description: "" },
+      { path: "/projects/edgo/lightMode_homepage.jpg", description: "" },
+      { path: "/projects/edgo/lightMode_question.jpg", description: "" },
     ],
   },
   {
@@ -72,9 +92,9 @@ export const projects: ProjectTypes[] = [
     It allows a user to freely style and create components which integrate into Home Assistant.
     `,
     images: [
-      "/projects/hacomponents/homepage_dark.png",
-      "/projects/hacomponents/homepage_light.png",
-      "/projects/hacomponents/components_light.png",
+      { path: "/projects/hacomponents/homepage_dark.png", description: "" },
+      { path: "/projects/hacomponents/homepage_light.png", description: "" },
+      { path: "/projects/hacomponents/components_light.png", description: "" },
     ],
   },
   {
@@ -88,7 +108,12 @@ export const projects: ProjectTypes[] = [
     description: `OPFS Browser is a Firefox addon created so that I could have a way to easily debug Origin Private File System (OPFS) issues.
     This was directly created in response to frustrations in debugging Inkproof on Firefox as there was no extension to do so unlike on Chrome.
     `,
-    images: ["/projects/opfs-browser/opfs-browser-screenshot.png"],
+    images: [
+      {
+        path: "/projects/opfs-browser/opfs-browser-screenshot.png",
+        description: "",
+      },
+    ],
   },
   {
     name: "Subtext",
@@ -109,10 +134,10 @@ export const projects: ProjectTypes[] = [
     description:
       "Subtext is an easy to use subtitling app, which allows an user to utilise AI models to generate subtitles entirely on device.",
     images: [
-      "/projects/subtextapp/ScreenshotDark.png",
-      "/projects/subtextapp/ScreenshotLight.png",
-      "/projects/subtextapp/SiteLight.png",
-      "/projects/subtextapp/SiteDark.png",
+      { path: "/projects/subtextapp/ScreenshotDark.png", description: "" },
+      { path: "/projects/subtextapp/ScreenshotLight.png", description: "" },
+      { path: "/projects/subtextapp/SiteLight.png", description: "" },
+      { path: "/projects/subtextapp/SiteDark.png", description: "" },
     ],
   },
   {
@@ -126,20 +151,20 @@ export const projects: ProjectTypes[] = [
     description:
       "This very website you are on right now! This website is built using Next.JS and TailwindCSS. The gallery shows the final v2 design, followed by the original v1 design.",
     images: [
-      "/projects/portfolio/v2/home_dark.png",
-      "/projects/portfolio/v2/home_light.png",
-      "/projects/portfolio/v2/projects_dark.png",
-      "/projects/portfolio/v2/projects_light.png",
-      "/projects/portfolio/v2/mobile_dark.png",
-      "/projects/portfolio/v2/mobile_light.png",
-      "/projects/portfolio/v1/home_dark.png",
-      "/projects/portfolio/v1/home_light.png",
-      "/projects/portfolio/v1/blog_dark.png",
-      "/projects/portfolio/v1/blog_light.png",
-      "/projects/portfolio/v1/projects_dark.png",
-      "/projects/portfolio/v1/projects_light.png",
-      "/projects/portfolio/v1/mobile_dark.png",
-      "/projects/portfolio/v1/mobile_light.png",
+      { path: "/projects/portfolio/v2/home_dark.png", description: "" },
+      { path: "/projects/portfolio/v2/home_light.png", description: "" },
+      { path: "/projects/portfolio/v2/projects_dark.png", description: "" },
+      { path: "/projects/portfolio/v2/projects_light.png", description: "" },
+      { path: "/projects/portfolio/v2/mobile_dark.png", description: "" },
+      { path: "/projects/portfolio/v2/mobile_light.png", description: "" },
+      { path: "/projects/portfolio/v1/home_dark.png", description: "" },
+      { path: "/projects/portfolio/v1/home_light.png", description: "" },
+      { path: "/projects/portfolio/v1/blog_dark.png", description: "" },
+      { path: "/projects/portfolio/v1/blog_light.png", description: "" },
+      { path: "/projects/portfolio/v1/projects_dark.png", description: "" },
+      { path: "/projects/portfolio/v1/projects_light.png", description: "" },
+      { path: "/projects/portfolio/v1/mobile_dark.png", description: "" },
+      { path: "/projects/portfolio/v1/mobile_light.png", description: "" },
     ],
   },
   {
@@ -185,8 +210,8 @@ export const projects: ProjectTypes[] = [
       It is also my entry to the Bolt.new 2025 Hackathon.
       The project is primarily designed for client-side use, heavily utilising the Origin Private File System (OPFS).`,
     images: [
-      "/projects/inkproof/inkproof_editor_dark.png",
-      "/projects/inkproof/inkproof_editor_light.png",
+      { path: "/projects/inkproof/inkproof_editor_dark.png", description: "" },
+      { path: "/projects/inkproof/inkproof_editor_light.png", description: "" },
     ],
   },
   {
@@ -207,11 +232,14 @@ export const projects: ProjectTypes[] = [
     description:
       "A Submission for the AMD Pervasive AI Developer Challenge.\nAn subtitling program which uses Whisper on a Ryzen AI NPU to generate real-time subtitles for an audio source.",
     images: [
-      "/projects/ryzensubtitles/Certificates for the Winning Team.jpg",
-      "/projects/ryzensubtitles/simple_light.png",
-      "/projects/ryzensubtitles/simple_dark.png",
-      "/projects/ryzensubtitles/complex_light.png",
-      "/projects/ryzensubtitles/complex_dark.png",
+      {
+        path: "/projects/ryzensubtitles/Certificates for the Winning Team.jpg",
+        description: "",
+      },
+      { path: "/projects/ryzensubtitles/simple_light.png", description: "" },
+      { path: "/projects/ryzensubtitles/simple_dark.png", description: "" },
+      { path: "/projects/ryzensubtitles/complex_light.png", description: "" },
+      { path: "/projects/ryzensubtitles/complex_dark.png", description: "" },
     ],
     cert: "https://utfs.io/f/NQ2gjwtsCGtKCqzKLe2jLhGCvurfiFms5UkNDxORWnd0pSE1",
   },
@@ -241,14 +269,35 @@ export const projects: ProjectTypes[] = [
     download:
       "https://github.com/uoa-compsci399-s2-2023/capstone-project-team-34-code-critters/releases/tag/v1.2.4",
     images: [
-      "/projects/codecritters/codecritters_light.png",
-      "/projects/codecritters/codecritters_dark.png",
-      "/projects/codecritters/codecritters_upload_light.png",
-      "/projects/codecritters/codecritters_upload_dark.png",
-      "/projects/codecritters/codecritters_predictions_light.png",
-      "/projects/codecritters/codecritters_predictions_dark.png",
-      "/projects/codecritters/codecritters_predictions_about_light.png",
-      "/projects/codecritters/codecritters_predictions_about_dark.png",
+      {
+        path: "/projects/codecritters/codecritters_light.png",
+        description: "",
+      },
+      { path: "/projects/codecritters/codecritters_dark.png", description: "" },
+      {
+        path: "/projects/codecritters/codecritters_upload_light.png",
+        description: "",
+      },
+      {
+        path: "/projects/codecritters/codecritters_upload_dark.png",
+        description: "",
+      },
+      {
+        path: "/projects/codecritters/codecritters_predictions_light.png",
+        description: "",
+      },
+      {
+        path: "/projects/codecritters/codecritters_predictions_dark.png",
+        description: "",
+      },
+      {
+        path: "/projects/codecritters/codecritters_predictions_about_light.png",
+        description: "",
+      },
+      {
+        path: "/projects/codecritters/codecritters_predictions_about_dark.png",
+        description: "",
+      },
     ],
   },
   {
@@ -265,8 +314,14 @@ export const projects: ProjectTypes[] = [
     download:
       "https://github.com/uoa-compsci399-s2-2023/capstone-project-team-34-code-critters-flutterapp/releases/tag/v1.0.0",
     images: [
-      "/projects/codecrittersapp/codecrittersapp.jpg",
-      "/projects/codecrittersapp/codecrittersapp_prediction.png",
+      {
+        path: "/projects/codecrittersapp/codecrittersapp.jpg",
+        description: "",
+      },
+      {
+        path: "/projects/codecrittersapp/codecrittersapp_prediction.png",
+        description: "",
+      },
     ],
   },
   {
@@ -292,9 +347,9 @@ export const projects: ProjectTypes[] = [
     github: "https://github.com/jchu634/loopy-desktop",
     download: "https://github.com/jchu634/loopy-desktop/releases/tag/v1.2.1",
     images: [
-      "/projects/loopy/Loopy.png",
-      "/projects/loopy/loopy_output.gif",
-      "/projects/loopy/loopy_example.png",
+      { path: "/projects/loopy/Loopy.png", description: "" },
+      { path: "/projects/loopy/loopy_output.gif", description: "" },
+      { path: "/projects/loopy/loopy_example.png", description: "" },
     ],
   },
   {
@@ -308,7 +363,7 @@ export const projects: ProjectTypes[] = [
       "This game has a playable windows build and a webGL build which can be played in your browser through the link below",
     github: "https://github.com/jchu634/fakman",
     website: "/projects/games/Fakman",
-    images: ["/projects/fakman/Fakman.png"],
+    images: [{ path: "/projects/fakman/Fakman.png", description: "" }],
   },
   {
     name: "Brookshear Machine Simulator",

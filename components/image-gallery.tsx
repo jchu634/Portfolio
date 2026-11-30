@@ -19,9 +19,14 @@ import {
 } from "@/components/ui/dialog";
 import { Skeleton } from "@/components/ui/skeleton";
 
+export type GalleryImageItem = {
+  path: string;
+  description?: string;
+};
+
 type ImageGalleryProps = {
   label?: string;
-  images: string[];
+  images: GalleryImageItem[];
 };
 
 function GalleryImage(
@@ -69,31 +74,43 @@ export function ImageGallery({
         opts={{ align: "start", slidesToScroll: 1 }}
       >
         <CarouselContent className="-ml-3 items-center">
-          {images.map((image, index) => (
-            <CarouselItem
-              key={image}
-              className="max-w-full basis-auto pl-3"
-              aria-label={`${index + 1} of ${images.length}`}
-            >
-              <DialogTrigger asChild>
-                <button
-                  type="button"
-                  aria-label={`Enlarge image ${index + 1} in ${label}`}
-                  onClick={() => setSelectedIndex(index)}
-                  className="block cursor-zoom-in overflow-hidden rounded-lg focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-orange-500"
-                >
-                  <GalleryImage
-                    src={image}
-                    alt={`${label}, image ${index + 1}`}
-                    width={600}
-                    height={600}
-                    sizes="(max-width: 640px) 70vw, 600px"
-                    className="h-auto max-h-60 w-auto max-w-full object-contain sm:max-h-72"
-                  />
-                </button>
-              </DialogTrigger>
-            </CarouselItem>
-          ))}
+          {images.map((image, index) => {
+            const description = image.description?.trim();
+            const altText = description || `${label}, image ${index + 1}`;
+
+            return (
+              <CarouselItem
+                key={image.path}
+                className="max-w-full basis-auto pl-3"
+                aria-label={`${index + 1} of ${images.length}`}
+              >
+                <figure className="flex flex-col items-center">
+                  <DialogTrigger asChild>
+                    <button
+                      type="button"
+                      aria-label={`Enlarge image ${index + 1} in ${label}`}
+                      onClick={() => setSelectedIndex(index)}
+                      className="block cursor-zoom-in overflow-hidden rounded-lg focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-orange-500"
+                    >
+                      <GalleryImage
+                        src={image.path}
+                        alt={altText}
+                        width={600}
+                        height={600}
+                        sizes="(max-width: 640px) 70vw, 600px"
+                        className="h-auto max-h-60 w-auto max-w-full object-contain sm:max-h-72"
+                      />
+                    </button>
+                  </DialogTrigger>
+                  {description && (
+                    <figcaption className="mt-1.5 max-w-full text-center text-xs text-muted-foreground">
+                      {description}
+                    </figcaption>
+                  )}
+                </figure>
+              </CarouselItem>
+            );
+          })}
         </CarouselContent>
         {images.length > 1 && (
           <>
@@ -119,22 +136,32 @@ export function ImageGallery({
           opts={{ startIndex: selectedIndex, loop: images.length > 1 }}
         >
           <CarouselContent>
-            {images.map((image, index) => (
-              <CarouselItem
-                key={image}
-                className="flex items-center justify-center"
-                aria-label={`${index + 1} of ${images.length}`}
-              >
-                <GalleryImage
-                  src={image}
-                  alt={`${label}, image ${index + 1}`}
-                  width={1600}
-                  height={1600}
-                  sizes="(max-width: 1280px) 85vw, 1100px"
-                  className="h-[70dvh] w-auto max-w-full object-contain"
-                />
-              </CarouselItem>
-            ))}
+            {images.map((image, index) => {
+              const description = image.description?.trim();
+              const altText = description || `${label}, image ${index + 1}`;
+
+              return (
+                <CarouselItem
+                  key={image.path}
+                  className="flex flex-col items-center justify-center gap-3"
+                  aria-label={`${index + 1} of ${images.length}`}
+                >
+                  <GalleryImage
+                    src={image.path}
+                    alt={altText}
+                    width={1600}
+                    height={1600}
+                    sizes="(max-width: 1280px) 85vw, 1100px"
+                    className="h-auto max-h-[70dvh] w-auto max-w-full object-contain"
+                  />
+                  {description && (
+                    <p className="max-w-2xl text-center text-sm text-muted-foreground">
+                      {description}
+                    </p>
+                  )}
+                </CarouselItem>
+              );
+            })}
           </CarouselContent>
           {images.length > 1 && (
             <>
