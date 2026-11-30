@@ -42,23 +42,39 @@ export const projects: ProjectTypes[] = [
     `,
     images: [
       {
-        path: "/projects/ouncebt/Homepage.png",
-        description: "Homepage v0.2",
+        path: "/projects/ouncebt/Homepage-0.3.png",
+        description: "Homepage v0.3",
       },
       {
         path: "/projects/ouncebt/MacroEditor.png",
         description: "Macro Editor",
       },
       {
-        path: "/projects/ouncebt/AppearanceEditor.png",
+        path: "/projects/ouncebt/Appearance-0.3.png",
+        description: "Appearence Editor v0.3",
+      },
+      {
+        path: "/projects/ouncebt/PresetEditor-0.3.png",
+        description: "Preset Editor v0.3",
+      },
+      {
+        path: "/projects/ouncebt/CompactHomepage-0.3.png",
+        description: "Compact Homepage v0.3",
+      },
+      {
+        path: "/projects/ouncebt/Homepage-0.2.png",
+        description: "Homepage v0.2",
+      },
+      {
+        path: "/projects/ouncebt/AppearanceEditor-0.2.png",
         description: "Appearence Editor v0.2",
       },
       {
-        path: "/projects/ouncebt/PresetEditor.png",
+        path: "/projects/ouncebt/PresetEditor-0.2.png",
         description: "Preset Editor v0.2",
       },
       {
-        path: "/projects/ouncebt/CompactHomepage.png",
+        path: "/projects/ouncebt/CompactHomepage-0.2.png",
         description: "Compact Homepage v0.2",
       },
     ],
@@ -73,12 +89,62 @@ export const projects: ProjectTypes[] = [
     description: `EdGo is a local-first client for the Ed Discussion forum platform.
     `,
     images: [
-      { path: "/projects/edgo/darkMode_course.jpg", description: "" },
-      { path: "/projects/edgo/darkMode_homepage.jpg", description: "" },
-      { path: "/projects/edgo/darkMode_question.jpg", description: "" },
-      { path: "/projects/edgo/lightMode_course.jpg", description: "" },
-      { path: "/projects/edgo/lightMode_homepage.jpg", description: "" },
-      { path: "/projects/edgo/lightMode_question.jpg", description: "" },
+      {
+        path: "/projects/edgo/darkMode_foldable_homepage.jpg",
+        description: "Homepage (Foldable)(v0.5)",
+      },
+      {
+        path: "/projects/edgo/darkMode_foldable_course.jpg",
+        description: "Course Page (Foldable)(v0.5)",
+      },
+      {
+        path: "/projects/edgo/darkMode_course.jpg",
+        description: "Course Page (Dark)(v0.5)",
+      },
+      {
+        path: "/projects/edgo/darkMode_homepage.jpg",
+        description: "Homepage (Dark)(v0.5)",
+      },
+      {
+        path: "/projects/edgo/darkMode_question.jpg",
+        description: "Question (Dark)(v0.5)",
+      },
+      {
+        path: "/projects/edgo/lightMode_course.jpg",
+        description: "Course Page (Light)(v0.5)",
+      },
+      {
+        path: "/projects/edgo/lightMode_homepage.jpg",
+        description: "Homepage (Light)(v0.5)",
+      },
+      {
+        path: "/projects/edgo/lightMode_question.jpg",
+        description: "Question Page (Light)(v0.5)",
+      },
+      {
+        path: "/projects/edgo/darkMode_course-0.4.jpg",
+        description: "Course Page (Dark)(v0.4)",
+      },
+      {
+        path: "/projects/edgo/darkMode_homepage-0.4.jpg",
+        description: "Homepage (Dark)(v0.4)",
+      },
+      {
+        path: "/projects/edgo/darkMode_question-0.4.jpg",
+        description: "Question (Dark)(v0.4)",
+      },
+      {
+        path: "/projects/edgo/lightMode_course-0.4.jpg",
+        description: "Course Page (Light)(v0.4)",
+      },
+      {
+        path: "/projects/edgo/lightMode_homepage-0.4.jpg",
+        description: "Homepage (Light)(v0.4)",
+      },
+      {
+        path: "/projects/edgo/lightMode_question-0.4.jpg",
+        description: "Question Page (Light)(v0.4)",
+      },
     ],
   },
   {
@@ -98,9 +164,18 @@ export const projects: ProjectTypes[] = [
     It allows a user to freely style and create components which integrate into Home Assistant.
     `,
     images: [
-      { path: "/projects/hacomponents/homepage_dark.png", description: "" },
-      { path: "/projects/hacomponents/homepage_light.png", description: "" },
-      { path: "/projects/hacomponents/components_light.png", description: "" },
+      {
+        path: "/projects/hacomponents/homepage_dark.png",
+        description: "Homepage (Dark)",
+      },
+      {
+        path: "/projects/hacomponents/homepage_light.png",
+        description: "Homepage (Light)",
+      },
+      {
+        path: "/projects/hacomponents/components_light.png",
+        description: "Components",
+      },
     ],
   },
   {
@@ -117,7 +192,7 @@ export const projects: ProjectTypes[] = [
     images: [
       {
         path: "/projects/opfs-browser/opfs-browser-screenshot.png",
-        description: "",
+        description: "Extension Preview",
       },
     ],
   },
@@ -140,10 +215,22 @@ export const projects: ProjectTypes[] = [
     description:
       "Subtext is an easy to use subtitling app, which allows an user to utilise AI models to generate subtitles entirely on device.",
     images: [
-      { path: "/projects/subtextapp/ScreenshotDark.png", description: "" },
-      { path: "/projects/subtextapp/ScreenshotLight.png", description: "" },
-      { path: "/projects/subtextapp/SiteLight.png", description: "" },
-      { path: "/projects/subtextapp/SiteDark.png", description: "" },
+      {
+        path: "/projects/subtextapp/ScreenshotDark.png",
+        description: "App (Dark)",
+      },
+      {
+        path: "/projects/subtextapp/ScreenshotLight.png",
+        description: "App (Light)",
+      },
+      {
+        path: "/projects/subtextapp/SiteLight.png",
+        description: "Website (Light)",
+      },
+      {
+        path: "/projects/subtextapp/SiteDark.png",
+        description: "Website (Dark)",
+      },
     ],
   },
   {
@@ -157,20 +244,62 @@ export const projects: ProjectTypes[] = [
     description:
       "This very website you are on right now! This website is built using Next.JS and TailwindCSS. The gallery shows the final v2 design, followed by the original v1 design.",
     images: [
-      { path: "/projects/portfolio/v2/home_dark.png", description: "" },
-      { path: "/projects/portfolio/v2/home_light.png", description: "" },
-      { path: "/projects/portfolio/v2/projects_dark.png", description: "" },
-      { path: "/projects/portfolio/v2/projects_light.png", description: "" },
-      { path: "/projects/portfolio/v2/mobile_dark.png", description: "" },
-      { path: "/projects/portfolio/v2/mobile_light.png", description: "" },
-      { path: "/projects/portfolio/v1/home_dark.png", description: "" },
-      { path: "/projects/portfolio/v1/home_light.png", description: "" },
-      { path: "/projects/portfolio/v1/blog_dark.png", description: "" },
-      { path: "/projects/portfolio/v1/blog_light.png", description: "" },
-      { path: "/projects/portfolio/v1/projects_dark.png", description: "" },
-      { path: "/projects/portfolio/v1/projects_light.png", description: "" },
-      { path: "/projects/portfolio/v1/mobile_dark.png", description: "" },
-      { path: "/projects/portfolio/v1/mobile_light.png", description: "" },
+      {
+        path: "/projects/portfolio/v2/home_dark.png",
+        description: "Homepage (Dark)(v2)",
+      },
+      {
+        path: "/projects/portfolio/v2/home_light.png",
+        description: "Homepage (Light)(v2)",
+      },
+      {
+        path: "/projects/portfolio/v2/projects_dark.png",
+        description: "Projects (Dark)(v2)",
+      },
+      {
+        path: "/projects/portfolio/v2/projects_light.png",
+        description: "Projects (Light)(v2)",
+      },
+      {
+        path: "/projects/portfolio/v2/mobile_dark.png",
+        description: "Mobile (Dark)(v2)",
+      },
+      {
+        path: "/projects/portfolio/v2/mobile_light.png",
+        description: "Mobile (Light)(v2)",
+      },
+      {
+        path: "/projects/portfolio/v1/home_dark.png",
+        description: "Homepage (Dark)(v1)",
+      },
+      {
+        path: "/projects/portfolio/v1/home_light.png",
+        description: "Homepage (Light)(v1)",
+      },
+      {
+        path: "/projects/portfolio/v1/blog_dark.png",
+        description: "Blog (Dark)(v1)",
+      },
+      {
+        path: "/projects/portfolio/v1/blog_light.png",
+        description: "Blog (Light)(v1)",
+      },
+      {
+        path: "/projects/portfolio/v1/projects_dark.png",
+        description: "Projects (Dark)(v1)",
+      },
+      {
+        path: "/projects/portfolio/v1/projects_light.png",
+        description: "Projects (Light)(v1)",
+      },
+      {
+        path: "/projects/portfolio/v1/mobile_dark.png",
+        description: "Mobile (Dark)(v1)",
+      },
+      {
+        path: "/projects/portfolio/v1/mobile_light.png",
+        description: "Mobile (Light)(v1)",
+      },
     ],
   },
   {
@@ -216,8 +345,14 @@ export const projects: ProjectTypes[] = [
       It is also my entry to the Bolt.new 2025 Hackathon.
       The project is primarily designed for client-side use, heavily utilising the Origin Private File System (OPFS).`,
     images: [
-      { path: "/projects/inkproof/inkproof_editor_dark.png", description: "" },
-      { path: "/projects/inkproof/inkproof_editor_light.png", description: "" },
+      {
+        path: "/projects/inkproof/inkproof_editor_dark.png",
+        description: "Editor (Dark)",
+      },
+      {
+        path: "/projects/inkproof/inkproof_editor_light.png",
+        description: "Editor (Light)",
+      },
     ],
   },
   {
@@ -240,12 +375,11 @@ export const projects: ProjectTypes[] = [
     images: [
       {
         path: "/projects/ryzensubtitles/Certificates for the Winning Team.jpg",
-        description: "",
       },
-      { path: "/projects/ryzensubtitles/simple_light.png", description: "" },
-      { path: "/projects/ryzensubtitles/simple_dark.png", description: "" },
-      { path: "/projects/ryzensubtitles/complex_light.png", description: "" },
-      { path: "/projects/ryzensubtitles/complex_dark.png", description: "" },
+      { path: "/projects/ryzensubtitles/simple_light.png" },
+      { path: "/projects/ryzensubtitles/simple_dark.png" },
+      { path: "/projects/ryzensubtitles/complex_light.png" },
+      { path: "/projects/ryzensubtitles/complex_dark.png" },
     ],
     cert: "https://utfs.io/f/NQ2gjwtsCGtKCqzKLe2jLhGCvurfiFms5UkNDxORWnd0pSE1",
   },
@@ -275,35 +409,14 @@ export const projects: ProjectTypes[] = [
     download:
       "https://github.com/uoa-compsci399-s2-2023/capstone-project-team-34-code-critters/releases/tag/v1.2.4",
     images: [
-      {
-        path: "/projects/codecritters/codecritters_light.png",
-        description: "",
-      },
-      { path: "/projects/codecritters/codecritters_dark.png", description: "" },
-      {
-        path: "/projects/codecritters/codecritters_upload_light.png",
-        description: "",
-      },
-      {
-        path: "/projects/codecritters/codecritters_upload_dark.png",
-        description: "",
-      },
-      {
-        path: "/projects/codecritters/codecritters_predictions_light.png",
-        description: "",
-      },
-      {
-        path: "/projects/codecritters/codecritters_predictions_dark.png",
-        description: "",
-      },
-      {
-        path: "/projects/codecritters/codecritters_predictions_about_light.png",
-        description: "",
-      },
-      {
-        path: "/projects/codecritters/codecritters_predictions_about_dark.png",
-        description: "",
-      },
+      { path: "/projects/codecritters/codecritters_light.png" },
+      { path: "/projects/codecritters/codecritters_dark.png" },
+      { path: "/projects/codecritters/codecritters_upload_light.png" },
+      { path: "/projects/codecritters/codecritters_upload_dark.png" },
+      { path: "/projects/codecritters/codecritters_predictions_light.png" },
+      { path: "/projects/codecritters/codecritters_predictions_dark.png" },
+      { path: "/projects/codecritters/codecritters_predictions_about_light.png" },
+      { path: "/projects/codecritters/codecritters_predictions_about_dark.png" },
     ],
   },
   {
@@ -320,14 +433,8 @@ export const projects: ProjectTypes[] = [
     download:
       "https://github.com/uoa-compsci399-s2-2023/capstone-project-team-34-code-critters-flutterapp/releases/tag/v1.0.0",
     images: [
-      {
-        path: "/projects/codecrittersapp/codecrittersapp.jpg",
-        description: "",
-      },
-      {
-        path: "/projects/codecrittersapp/codecrittersapp_prediction.png",
-        description: "",
-      },
+      { path: "/projects/codecrittersapp/codecrittersapp.jpg" },
+      { path: "/projects/codecrittersapp/codecrittersapp_prediction.png" },
     ],
   },
   {
@@ -353,10 +460,10 @@ export const projects: ProjectTypes[] = [
     github: "https://github.com/jchu634/loopy-desktop",
     download: "https://github.com/jchu634/loopy-desktop/releases/tag/v1.2.1",
     images: [
-      { path: "/projects/loopy/Loopy.png", description: "" },
-      { path: "/projects/loopy/loopy_example.png", description: "" },
+      { path: "/projects/loopy/Loopy.png" },
+      { path: "/projects/loopy/loopy_example.png" },
     ],
-    videos: [{ path: "/projects/loopy/loopy_output.mp4", description: "" }],
+    videos: [{ path: "/projects/loopy/loopy_output.mp4" }],
   },
   {
     name: "Fakman",
@@ -369,7 +476,7 @@ export const projects: ProjectTypes[] = [
       "This game has a playable windows build and a webGL build which can be played in your browser through the link below",
     github: "https://github.com/jchu634/fakman",
     website: "/projects/games/Fakman",
-    images: [{ path: "/projects/fakman/Fakman.png", description: "" }],
+    images: [{ path: "/projects/fakman/Fakman.png" }],
   },
   {
     name: "Brookshear Machine Simulator",
