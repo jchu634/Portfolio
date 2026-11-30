@@ -138,10 +138,14 @@ export default function Page() {
                             )}
                           </div>
                           {(project.images?.length ||
+                            project.images_light?.length ||
+                            project.images_dark?.length ||
                             project.videos?.length) && (
                             <ImageGallery
                               label={`${project.name} gallery`}
                               images={project.images}
+                              imagesLight={project.images_light}
+                              imagesDark={project.images_dark}
                               videos={project.videos}
                             />
                           )}

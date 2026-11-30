@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { useTheme } from "next-themes";
 import { type ComponentProps, useRef, useState } from "react";
 import {
   Carousel,
@@ -35,6 +36,8 @@ type GalleryMediaItem =
 type ImageGalleryProps = {
   label?: string;
   images?: GalleryImageItem[];
+  imagesLight?: GalleryImageItem[];
+  imagesDark?: GalleryImageItem[];
   videos?: GalleryVideoItem[];
 };
 
@@ -111,14 +114,20 @@ function GalleryVideo({
 export function ImageGallery({
   label = "Image gallery",
   images = [],
+  imagesLight = [],
+  imagesDark = [],
   videos = [],
 }: ImageGalleryProps) {
   const [open, setOpen] = useState(false);
   const [selectedIndex, setSelectedIndex] = useState(0);
   const lastTriggerRef = useRef<HTMLButtonElement | null>(null);
+  const { resolvedTheme } = useTheme();
+
+  const themedImages = resolvedTheme === "dark" ? imagesDark : imagesLight;
 
   const mediaItems: GalleryMediaItem[] = [
     ...images.map((item) => ({ ...item, kind: "image" as const })),
+    ...themedImages.map((item) => ({ ...item, kind: "image" as const })),
     ...videos.map((item) => ({ ...item, kind: "video" as const })),
   ];
 

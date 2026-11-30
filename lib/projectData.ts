@@ -20,6 +20,8 @@ interface ProjectTypes {
   brief: string;
   description: string;
   images?: ProjectImage[];
+  images_light?: ProjectImage[];
+  images_dark?: ProjectImage[];
   videos?: ProjectVideo[];
 }
 
@@ -97,53 +99,57 @@ export const projects: ProjectTypes[] = [
         path: "/projects/edgo/darkMode_foldable_course.jpg",
         description: "Course Page (Foldable)(v0.5)",
       },
+    ],
+    images_dark: [
       {
         path: "/projects/edgo/darkMode_course.jpg",
-        description: "Course Page (Dark)(v0.5)",
+        description: "Course Page (v0.5)",
       },
       {
         path: "/projects/edgo/darkMode_homepage.jpg",
-        description: "Homepage (Dark)(v0.5)",
+        description: "Homepage (v0.5)",
       },
       {
         path: "/projects/edgo/darkMode_question.jpg",
-        description: "Question (Dark)(v0.5)",
-      },
-      {
-        path: "/projects/edgo/lightMode_course.jpg",
-        description: "Course Page (Light)(v0.5)",
-      },
-      {
-        path: "/projects/edgo/lightMode_homepage.jpg",
-        description: "Homepage (Light)(v0.5)",
-      },
-      {
-        path: "/projects/edgo/lightMode_question.jpg",
-        description: "Question Page (Light)(v0.5)",
+        description: "Question (v0.5)",
       },
       {
         path: "/projects/edgo/darkMode_course-0.4.jpg",
-        description: "Course Page (Dark)(v0.4)",
+        description: "Course Page (v0.4)",
       },
       {
         path: "/projects/edgo/darkMode_homepage-0.4.jpg",
-        description: "Homepage (Dark)(v0.4)",
+        description: "Homepage (v0.4)",
       },
       {
         path: "/projects/edgo/darkMode_question-0.4.jpg",
-        description: "Question (Dark)(v0.4)",
+        description: "Question (v0.4)",
+      },
+    ],
+    images_light: [
+      {
+        path: "/projects/edgo/lightMode_course.jpg",
+        description: "Course Page (v0.5)",
+      },
+      {
+        path: "/projects/edgo/lightMode_homepage.jpg",
+        description: "Homepage (v0.5)",
+      },
+      {
+        path: "/projects/edgo/lightMode_question.jpg",
+        description: "Question Page (v0.5)",
       },
       {
         path: "/projects/edgo/lightMode_course-0.4.jpg",
-        description: "Course Page (Light)(v0.4)",
+        description: "Course Page (v0.4)",
       },
       {
         path: "/projects/edgo/lightMode_homepage-0.4.jpg",
-        description: "Homepage (Light)(v0.4)",
+        description: "Homepage (v0.4)",
       },
       {
         path: "/projects/edgo/lightMode_question-0.4.jpg",
-        description: "Question Page (Light)(v0.4)",
+        description: "Question Page (v0.4)",
       },
     ],
   },
@@ -165,16 +171,20 @@ export const projects: ProjectTypes[] = [
     `,
     images: [
       {
-        path: "/projects/hacomponents/homepage_dark.png",
-        description: "Homepage (Dark)",
-      },
-      {
-        path: "/projects/hacomponents/homepage_light.png",
-        description: "Homepage (Light)",
-      },
-      {
         path: "/projects/hacomponents/components_light.png",
         description: "Components",
+      },
+    ],
+    images_dark: [
+      {
+        path: "/projects/hacomponents/homepage_dark.png",
+        description: "Homepage",
+      },
+    ],
+    images_light: [
+      {
+        path: "/projects/hacomponents/homepage_light.png",
+        description: "Homepage",
       },
     ],
   },
@@ -214,22 +224,24 @@ export const projects: ProjectTypes[] = [
     brief: "A Local AI Subtitling app.",
     description:
       "Subtext is an easy to use subtitling app, which allows an user to utilise AI models to generate subtitles entirely on device.",
-    images: [
+    images_dark: [
       {
         path: "/projects/subtextapp/ScreenshotDark.png",
-        description: "App (Dark)",
-      },
-      {
-        path: "/projects/subtextapp/ScreenshotLight.png",
-        description: "App (Light)",
-      },
-      {
-        path: "/projects/subtextapp/SiteLight.png",
-        description: "Website (Light)",
+        description: "App",
       },
       {
         path: "/projects/subtextapp/SiteDark.png",
-        description: "Website (Dark)",
+        description: "Website",
+      },
+    ],
+    images_light: [
+      {
+        path: "/projects/subtextapp/ScreenshotLight.png",
+        description: "App",
+      },
+      {
+        path: "/projects/subtextapp/SiteLight.png",
+        description: "Website",
       },
     ],
   },
@@ -243,62 +255,64 @@ export const projects: ProjectTypes[] = [
     brief: "This very website! 😊",
     description:
       "This very website you are on right now! This website is built using Next.JS and TailwindCSS. The gallery shows the final v2 design, followed by the original v1 design.",
-    images: [
+    images_dark: [
       {
         path: "/projects/portfolio/v2/home_dark.png",
-        description: "Homepage (Dark)(v2)",
-      },
-      {
-        path: "/projects/portfolio/v2/home_light.png",
-        description: "Homepage (Light)(v2)",
+        description: "Homepage (v2)",
       },
       {
         path: "/projects/portfolio/v2/projects_dark.png",
-        description: "Projects (Dark)(v2)",
-      },
-      {
-        path: "/projects/portfolio/v2/projects_light.png",
-        description: "Projects (Light)(v2)",
+        description: "Projects (v2)",
       },
       {
         path: "/projects/portfolio/v2/mobile_dark.png",
-        description: "Mobile (Dark)(v2)",
-      },
-      {
-        path: "/projects/portfolio/v2/mobile_light.png",
-        description: "Mobile (Light)(v2)",
+        description: "Mobile (v2)",
       },
       {
         path: "/projects/portfolio/v1/home_dark.png",
-        description: "Homepage (Dark)(v1)",
-      },
-      {
-        path: "/projects/portfolio/v1/home_light.png",
-        description: "Homepage (Light)(v1)",
+        description: "Homepage (v1)",
       },
       {
         path: "/projects/portfolio/v1/blog_dark.png",
-        description: "Blog (Dark)(v1)",
-      },
-      {
-        path: "/projects/portfolio/v1/blog_light.png",
-        description: "Blog (Light)(v1)",
+        description: "Blog (v1)",
       },
       {
         path: "/projects/portfolio/v1/projects_dark.png",
-        description: "Projects (Dark)(v1)",
-      },
-      {
-        path: "/projects/portfolio/v1/projects_light.png",
-        description: "Projects (Light)(v1)",
+        description: "Projects (v1)",
       },
       {
         path: "/projects/portfolio/v1/mobile_dark.png",
-        description: "Mobile (Dark)(v1)",
+        description: "Mobile (v1)",
+      },
+    ],
+    images_light: [
+      {
+        path: "/projects/portfolio/v2/home_light.png",
+        description: "Homepage (v2)",
+      },
+      {
+        path: "/projects/portfolio/v2/projects_light.png",
+        description: "Projects (v2)",
+      },
+      {
+        path: "/projects/portfolio/v2/mobile_light.png",
+        description: "Mobile (v2)",
+      },
+      {
+        path: "/projects/portfolio/v1/home_light.png",
+        description: "Homepage (v1)",
+      },
+      {
+        path: "/projects/portfolio/v1/blog_light.png",
+        description: "Blog (v1)",
+      },
+      {
+        path: "/projects/portfolio/v1/projects_light.png",
+        description: "Projects (v1)",
       },
       {
         path: "/projects/portfolio/v1/mobile_light.png",
-        description: "Mobile (Light)(v1)",
+        description: "Mobile (v1)",
       },
     ],
   },
@@ -344,14 +358,16 @@ export const projects: ProjectTypes[] = [
     description: `Inkproof is an pet project that I really wanted to exist.
       It is also my entry to the Bolt.new 2025 Hackathon.
       The project is primarily designed for client-side use, heavily utilising the Origin Private File System (OPFS).`,
-    images: [
+    images_dark: [
       {
         path: "/projects/inkproof/inkproof_editor_dark.png",
-        description: "Editor (Dark)",
+        description: "Editor",
       },
+    ],
+    images_light: [
       {
         path: "/projects/inkproof/inkproof_editor_light.png",
-        description: "Editor (Light)",
+        description: "Editor",
       },
     ],
   },
@@ -376,9 +392,13 @@ export const projects: ProjectTypes[] = [
       {
         path: "/projects/ryzensubtitles/Certificates for the Winning Team.jpg",
       },
+    ],
+    images_light: [
       { path: "/projects/ryzensubtitles/simple_light.png" },
-      { path: "/projects/ryzensubtitles/simple_dark.png" },
       { path: "/projects/ryzensubtitles/complex_light.png" },
+    ],
+    images_dark: [
+      { path: "/projects/ryzensubtitles/simple_dark.png" },
       { path: "/projects/ryzensubtitles/complex_dark.png" },
     ],
     cert: "https://utfs.io/f/NQ2gjwtsCGtKCqzKLe2jLhGCvurfiFms5UkNDxORWnd0pSE1",
@@ -408,15 +428,21 @@ export const projects: ProjectTypes[] = [
     website: "https://codecritters.live/",
     download:
       "https://github.com/uoa-compsci399-s2-2023/capstone-project-team-34-code-critters/releases/tag/v1.2.4",
-    images: [
+    images_light: [
       { path: "/projects/codecritters/codecritters_light.png" },
-      { path: "/projects/codecritters/codecritters_dark.png" },
       { path: "/projects/codecritters/codecritters_upload_light.png" },
-      { path: "/projects/codecritters/codecritters_upload_dark.png" },
       { path: "/projects/codecritters/codecritters_predictions_light.png" },
+      {
+        path: "/projects/codecritters/codecritters_predictions_about_light.png",
+      },
+    ],
+    images_dark: [
+      { path: "/projects/codecritters/codecritters_dark.png" },
+      { path: "/projects/codecritters/codecritters_upload_dark.png" },
       { path: "/projects/codecritters/codecritters_predictions_dark.png" },
-      { path: "/projects/codecritters/codecritters_predictions_about_light.png" },
-      { path: "/projects/codecritters/codecritters_predictions_about_dark.png" },
+      {
+        path: "/projects/codecritters/codecritters_predictions_about_dark.png",
+      },
     ],
   },
   {
