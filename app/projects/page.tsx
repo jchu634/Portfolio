@@ -137,10 +137,12 @@ export default function Page() {
                               </Button>
                             )}
                           </div>
-                          {project.images && (
+                          {(project.images?.length ||
+                            project.videos?.length) && (
                             <ImageGallery
                               label={`${project.name} gallery`}
                               images={project.images}
+                              videos={project.videos}
                             />
                           )}
                         </div>

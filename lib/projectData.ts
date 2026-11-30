@@ -3,6 +3,11 @@ export interface ProjectImage {
   description?: string;
 }
 
+export interface ProjectVideo {
+  path: string;
+  description?: string;
+}
+
 interface ProjectTypes {
   name: string;
   type: string[];
@@ -15,6 +20,7 @@ interface ProjectTypes {
   brief: string;
   description: string;
   images?: ProjectImage[];
+  videos?: ProjectVideo[];
 }
 
 export const projects: ProjectTypes[] = [
@@ -348,9 +354,9 @@ export const projects: ProjectTypes[] = [
     download: "https://github.com/jchu634/loopy-desktop/releases/tag/v1.2.1",
     images: [
       { path: "/projects/loopy/Loopy.png", description: "" },
-      { path: "/projects/loopy/loopy_output.gif", description: "" },
       { path: "/projects/loopy/loopy_example.png", description: "" },
     ],
+    videos: [{ path: "/projects/loopy/loopy_output.mp4", description: "" }],
   },
   {
     name: "Fakman",

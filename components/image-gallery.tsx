@@ -24,9 +24,19 @@ export type GalleryImageItem = {
   description?: string;
 };
 
+export type GalleryVideoItem = {
+  path: string;
+  description?: string;
+};
+
+type GalleryMediaItem =
+  | (GalleryImageItem & { kind: "image" })
+  | (GalleryVideoItem & { kind: "video" });
+
 type ImageGalleryProps = {
   label?: string;
-  images: GalleryImageItem[];
+  images?: GalleryImageItem[];
+  videos?: GalleryVideoItem[];
 };
 
 function GalleryImage(
@@ -58,13 +68,60 @@ function GalleryImage(
   );
 }
 
+function GalleryVideo({
+  src,
+  ariaLabel,
+  className,
+  controls = false,
+}: {
+  src: string;
+  ariaLabel: string;
+  className?: string;
+  controls?: boolean;
+}) {
+  const [isLoading, setIsLoading] = useState(true);
+
+  return (
+    <div
+      className="relative max-w-full overflow-hidden rounded-lg"
+      aria-busy={isLoading}
+    >
+      {isLoading && (
+        <Skeleton
+          className="absolute inset-0 rounded-none"
+          aria-hidden="true"
+        />
+      )}
+      <video
+        src={src}
+        aria-label={ariaLabel}
+        autoPlay
+        loop
+        muted
+        playsInline
+        controls={controls}
+        preload="metadata"
+        className={`${className ?? ""} ${isLoading ? "opacity-0" : "opacity-100"}`}
+        onLoadedData={() => setIsLoading(false)}
+        onError={() => setIsLoading(false)}
+      />
+    </div>
+  );
+}
+
 export function ImageGallery({
   label = "Image gallery",
-  images,
+  images = [],
+  videos = [],
 }: ImageGalleryProps) {
   const [selectedIndex, setSelectedIndex] = useState(0);
 
-  if (images.length === 0) return null;
+  const mediaItems: GalleryMediaItem[] = [
+    ...images.map((item) => ({ ...item, kind: "image" as const })),
+    ...videos.map((item) => ({ ...item, kind: "video" as const })),
+  ];
+
+  if (mediaItems.length === 0) return null;
 
   return (
     <Dialog>
@@ -74,32 +131,41 @@ export function ImageGallery({
         opts={{ align: "start", slidesToScroll: 1 }}
       >
         <CarouselContent className="-ml-3 items-center">
-          {images.map((image, index) => {
-            const description = image.description?.trim();
-            const altText = description || `${label}, image ${index + 1}`;
+          {mediaItems.map((item, index) => {
+            const description = item.description?.trim();
+            const altText =
+              description || `${label}, ${item.kind} ${index + 1}`;
 
             return (
               <CarouselItem
-                key={image.path}
+                key={item.path}
                 className="max-w-full basis-auto pl-3"
-                aria-label={`${index + 1} of ${images.length}`}
+                aria-label={`${index + 1} of ${mediaItems.length}`}
               >
                 <figure className="flex flex-col items-center">
                   <DialogTrigger asChild>
                     <button
                       type="button"
-                      aria-label={`Enlarge image ${index + 1} in ${label}`}
+                      aria-label={`Enlarge ${item.kind} ${index + 1} in ${label}`}
                       onClick={() => setSelectedIndex(index)}
                       className="block cursor-zoom-in overflow-hidden rounded-lg focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-orange-500"
                     >
-                      <GalleryImage
-                        src={image.path}
-                        alt={altText}
-                        width={600}
-                        height={600}
-                        sizes="(max-width: 640px) 70vw, 600px"
-                        className="h-auto max-h-60 w-auto max-w-full object-contain sm:max-h-72"
-                      />
+                      {item.kind === "image" ? (
+                        <GalleryImage
+                          src={item.path}
+                          alt={altText}
+                          width={600}
+                          height={600}
+                          sizes="(max-width: 640px) 70vw, 600px"
+                          className="h-auto max-h-60 w-auto max-w-full object-contain sm:max-h-72"
+                        />
+                      ) : (
+                        <GalleryVideo
+                          src={item.path}
+                          ariaLabel={altText}
+                          className="h-auto max-h-60 w-auto max-w-full object-contain sm:max-h-72"
+                        />
+                      )}
                     </button>
                   </DialogTrigger>
                   {description && (
@@ -112,7 +178,7 @@ export function ImageGallery({
             );
           })}
         </CarouselContent>
-        {images.length > 1 && (
+        {mediaItems.length > 1 && (
           <>
             <CarouselPrevious className="left-0 hidden sm:inline-flex" />
             <CarouselNext className="right-0 hidden sm:inline-flex" />
@@ -131,29 +197,39 @@ export function ImageGallery({
           </DialogDescription>
         </DialogHeader>
         <Carousel
-          aria-label={`${label}, enlarged images`}
+          aria-label={`${label}, enlarged media`}
           className="min-w-0 sm:px-10"
-          opts={{ startIndex: selectedIndex, loop: images.length > 1 }}
+          opts={{ startIndex: selectedIndex, loop: mediaItems.length > 1 }}
         >
           <CarouselContent>
-            {images.map((image, index) => {
-              const description = image.description?.trim();
-              const altText = description || `${label}, image ${index + 1}`;
+            {mediaItems.map((item, index) => {
+              const description = item.description?.trim();
+              const altText =
+                description || `${label}, ${item.kind} ${index + 1}`;
 
               return (
                 <CarouselItem
-                  key={image.path}
+                  key={item.path}
                   className="flex flex-col items-center justify-center gap-3"
-                  aria-label={`${index + 1} of ${images.length}`}
+                  aria-label={`${index + 1} of ${mediaItems.length}`}
                 >
-                  <GalleryImage
-                    src={image.path}
-                    alt={altText}
-                    width={1600}
-                    height={1600}
-                    sizes="(max-width: 1280px) 85vw, 1100px"
-                    className="h-auto max-h-[70dvh] w-auto max-w-full object-contain"
-                  />
+                  {item.kind === "image" ? (
+                    <GalleryImage
+                      src={item.path}
+                      alt={altText}
+                      width={1600}
+                      height={1600}
+                      sizes="(max-width: 1280px) 85vw, 1100px"
+                      className="h-auto max-h-[70dvh] w-auto max-w-full object-contain"
+                    />
+                  ) : (
+                    <GalleryVideo
+                      src={item.path}
+                      ariaLabel={altText}
+                      controls
+                      className="h-auto max-h-[70dvh] w-auto max-w-full object-contain"
+                    />
+                  )}
                   {description && (
                     <p className="max-w-2xl text-center text-sm text-muted-foreground">
                       {description}
@@ -163,7 +239,7 @@ export function ImageGallery({
               );
             })}
           </CarouselContent>
-          {images.length > 1 && (
+          {mediaItems.length > 1 && (
             <>
               <CarouselPrevious className="left-0 hidden sm:inline-flex" />
               <CarouselNext className="right-0 hidden sm:inline-flex" />
