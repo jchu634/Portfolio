@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { type ComponentProps, useState } from "react";
+import { type ComponentProps, useRef, useState } from "react";
 import {
   Carousel,
   CarouselContent,
@@ -15,7 +15,6 @@ import {
   DialogDescription,
   DialogHeader,
   DialogTitle,
-  DialogTrigger,
 } from "@/components/ui/dialog";
 import { Skeleton } from "@/components/ui/skeleton";
 
@@ -114,7 +113,9 @@ export function ImageGallery({
   images = [],
   videos = [],
 }: ImageGalleryProps) {
+  const [open, setOpen] = useState(false);
   const [selectedIndex, setSelectedIndex] = useState(0);
+  const lastTriggerRef = useRef<HTMLButtonElement | null>(null);
 
   const mediaItems: GalleryMediaItem[] = [
     ...images.map((item) => ({ ...item, kind: "image" as const })),
@@ -124,7 +125,7 @@ export function ImageGallery({
   if (mediaItems.length === 0) return null;
 
   return (
-    <Dialog>
+    <Dialog open={open} onOpenChange={setOpen}>
       <Carousel
         aria-label={label}
         className="mt-4 w-full min-w-0 sm:px-10"
@@ -143,31 +144,33 @@ export function ImageGallery({
                 aria-label={`${index + 1} of ${mediaItems.length}`}
               >
                 <figure className="flex flex-col items-center">
-                  <DialogTrigger asChild>
-                    <button
-                      type="button"
-                      aria-label={`Enlarge ${item.kind} ${index + 1} in ${label}`}
-                      onClick={() => setSelectedIndex(index)}
-                      className="block cursor-zoom-in overflow-hidden rounded-lg focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-orange-500"
-                    >
-                      {item.kind === "image" ? (
-                        <GalleryImage
-                          src={item.path}
-                          alt={altText}
-                          width={600}
-                          height={600}
-                          sizes="(max-width: 640px) 70vw, 600px"
-                          className="h-auto max-h-60 w-auto max-w-full object-contain sm:max-h-72"
-                        />
-                      ) : (
-                        <GalleryVideo
-                          src={item.path}
-                          ariaLabel={altText}
-                          className="h-auto max-h-60 w-auto max-w-full object-contain sm:max-h-72"
-                        />
-                      )}
-                    </button>
-                  </DialogTrigger>
+                  <button
+                    type="button"
+                    aria-label={`Enlarge ${item.kind} ${index + 1} in ${label}`}
+                    onClick={(event) => {
+                      lastTriggerRef.current = event.currentTarget;
+                      setSelectedIndex(index);
+                      setOpen(true);
+                    }}
+                    className="block cursor-zoom-in overflow-hidden rounded-lg focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-orange-500"
+                  >
+                    {item.kind === "image" ? (
+                      <GalleryImage
+                        src={item.path}
+                        alt={altText}
+                        width={600}
+                        height={600}
+                        sizes="(max-width: 640px) 70vw, 600px"
+                        className="h-auto max-h-60 w-auto max-w-full object-contain sm:max-h-72"
+                      />
+                    ) : (
+                      <GalleryVideo
+                        src={item.path}
+                        ariaLabel={altText}
+                        className="h-auto max-h-60 w-auto max-w-full object-contain sm:max-h-72"
+                      />
+                    )}
+                  </button>
                   {description && (
                     <figcaption className="mt-1.5 max-w-full text-center text-xs text-muted-foreground">
                       {description}
@@ -186,7 +189,13 @@ export function ImageGallery({
         )}
       </Carousel>
 
-      <DialogContent className="w-[calc(100%-2rem)] max-w-6xl gap-3 p-4 sm:max-w-6xl sm:p-6">
+      <DialogContent
+        className="w-[calc(100%-2rem)] max-w-6xl gap-3 p-4 sm:max-w-6xl sm:p-6"
+        onCloseAutoFocus={(event) => {
+          event.preventDefault();
+          lastTriggerRef.current?.focus({ preventScroll: true });
+        }}
+      >
         <DialogHeader className="pr-8">
           <DialogTitle>{label}</DialogTitle>
           <DialogDescription>
