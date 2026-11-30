@@ -44,8 +44,8 @@ export const projects: ProjectCardType[] = [
     image: true,
     download: "https://github.com/jchu634/ounce-bt/releases/latest",
     priority: true,
-    image_light: "/projects/ouncebt/Homepage.png",
-    image_dark: "/projects/ouncebt/Homepage.png",
+    image_light: "/projects/ouncebt/Homepage-0.3.png",
+    image_dark: "/projects/ouncebt/Homepage-0.3.png",
     image_alt: "Ounce-bt App Screenshot",
   },
   {
