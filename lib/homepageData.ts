@@ -44,8 +44,8 @@ export const projects: ProjectCardType[] = [
     image: true,
     download: "https://github.com/jchu634/ounce-bt/releases/latest",
     priority: true,
-    image_light: "/projects/ouncebt/Homepage.png",
-    image_dark: "/projects/ouncebt/Homepage.png",
+    image_light: "/projects/ouncebt/Homepage-0.3.webp",
+    image_dark: "/projects/ouncebt/Homepage-0.3.webp",
     image_alt: "Ounce-bt App Screenshot",
   },
   {
@@ -60,8 +60,8 @@ export const projects: ProjectCardType[] = [
     download:
       "https://github.com/jchu634/Subtext-app/releases/latest/download/Subtext-Setup.exe",
     priority: true,
-    image_light: "/projects/subtextapp/ScreenshotLight.png",
-    image_dark: "/projects/subtextapp/ScreenshotDark.png",
+    image_light: "/projects/subtextapp/ScreenshotLight.webp",
+    image_dark: "/projects/subtextapp/ScreenshotDark.webp",
     image_alt: "Subtext App Screenshot",
   },
   {
@@ -79,8 +79,8 @@ export const projects: ProjectCardType[] = [
     description: `A ShadCN/ui inspired component framework for Home Assistant Dashboards.`,
     image: true,
     priority: true,
-    image_light: "/projects/hacomponents/homepage_light.png",
-    image_dark: "/projects/hacomponents/homepage_dark.png",
+    image_light: "/projects/hacomponents/homepage_light.webp",
+    image_dark: "/projects/hacomponents/homepage_dark.webp",
   },
   {
     bgColor: "bg-[#1f464d]",
@@ -91,8 +91,8 @@ export const projects: ProjectCardType[] = [
     website: "https://www.hackster.io/jchu634/ryzen-ai-subtitling-5ead7f",
     description: "Real-Time Captions using the Ryzen AI NPU",
     image: true,
-    image_light: "/projects/ryzensubtitles/simple_light.png",
-    image_dark: "/projects/ryzensubtitles/simple_dark.png",
+    image_light: "/projects/ryzensubtitles/simple_light.webp",
+    image_dark: "/projects/ryzensubtitles/simple_dark.webp",
     image_alt: "Ryzen AI Subtitles Screenshot",
   },
   {
@@ -113,8 +113,8 @@ export const projects: ProjectCardType[] = [
     download:
       "https://github.com/uoa-compsci399-s2-2023/capstone-project-team-34-code-critters/releases/latest",
     image: true,
-    image_dark: "/projects/codecritters/codecritters_dark.png",
-    image_light: "/projects/codecritters/codecritters_light.png",
+    image_dark: "/projects/codecritters/codecritters_dark.webp",
+    image_light: "/projects/codecritters/codecritters_light.webp",
     image_alt: "CodeCritters Screenshot",
   },
   {
@@ -126,8 +126,8 @@ export const projects: ProjectCardType[] = [
     github: "https://github.com/jchu634/loopy-desktop",
     download: "https://github.com/jchu634/loopy-desktop/releases/latest",
     image: true,
-    image_dark: "/projects/loopy/Loopy.png",
-    image_light: "/projects/loopy/Loopy.png",
+    image_dark: "/projects/loopy/Loopy.webp",
+    image_light: "/projects/loopy/Loopy.webp",
     image_alt: "Loopy Desktop Screenshot",
   },
   {
@@ -139,8 +139,8 @@ export const projects: ProjectCardType[] = [
       "A Pacman clone written in C# using the Unity Engine.\nPlayable in the link below!",
     github: "https://github.com/jchu634/fakman",
     image: true,
-    image_dark: "/projects/fakman/Fakman.png",
-    image_light: "/projects/fakman/Fakman.png",
+    image_dark: "/projects/fakman/Fakman.webp",
+    image_light: "/projects/fakman/Fakman.webp",
     image_alt: "Fakman Screenshot",
     website: "/projects/games/Fakman",
   },

@@ -16,7 +16,7 @@ export default function MobileFooter() {
         >
           <Link href="/">
             <Image
-              src="/bigfavicon.png"
+              src="/bigfavicon.webp"
               alt="Profile Picture"
               width={50}
               height={50}
@@ -57,7 +57,7 @@ export default function MobileFooter() {
             rel="noopener noreferrer"
           >
             <Image
-              src="/LinkedIn-White.png"
+              src="/LinkedIn-White.webp"
               alt="linkedIn Profile Link"
               width={50}
               height={50}

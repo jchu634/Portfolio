@@ -60,7 +60,7 @@ export default function Post() {
             These are NVMe internally with a Broadcom SAS3008 converting to
             SAS/SATA
             <FigureWithCaption
-              src={"/blogs/6/ASUS RS620SA Front View.png"}
+              src={"/blogs/6/ASUS RS620SA Front View.webp"}
               aspectRatio={"aspect-[2086/758]"}
               className="not-prose block lg:hidden"
               figureWidth="w-full"
@@ -83,7 +83,7 @@ export default function Post() {
           </div>
 
           <FigureWithCaption
-            src={"/blogs/6/ASUS RS620SA Front View.png"}
+            src={"/blogs/6/ASUS RS620SA Front View.webp"}
             aspectRatio={"aspect-[2086/758]"}
             className="not-prose hidden lg:block"
             figureWidth="w-full"
@@ -95,7 +95,7 @@ export default function Post() {
           On the rear of the chassis you can access the redundant power supplies
           and the other 4 server nodes in this chassis.
           <FigureWithCaption
-            src={"/blogs/6/ASUS RS620SA Rear View.png"}
+            src={"/blogs/6/ASUS RS620SA Rear View.webp"}
             aspectRatio={"aspect-[1949/649]"}
             figureWidth="w-full"
             className="not-prose"
@@ -117,7 +117,7 @@ export default function Post() {
           slide-out cable management channel, which routes cables from the front
           2 nodes back to the rear.
           <FigureWithCaption
-            src={"/blogs/6/ASUS RS620SA Cable Management.png"}
+            src={"/blogs/6/ASUS RS620SA Cable Management.webp"}
             aspectRatio={"aspect-[1491/978]"}
             figureWidth="md:w-1/2 w-full"
             className="not-prose"
