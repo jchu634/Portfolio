@@ -44,39 +44,39 @@ export const projects: ProjectTypes[] = [
     `,
     images: [
       {
-        path: "/projects/ouncebt/Homepage-0.3.png",
+        path: "/projects/ouncebt/Homepage-0.3.webp",
         description: "Homepage v0.3",
       },
       {
-        path: "/projects/ouncebt/MacroEditor.png",
+        path: "/projects/ouncebt/MacroEditor.webp",
         description: "Macro Editor",
       },
       {
-        path: "/projects/ouncebt/Appearance-0.3.png",
+        path: "/projects/ouncebt/Appearance-0.3.webp",
         description: "Appearence Editor v0.3",
       },
       {
-        path: "/projects/ouncebt/PresetEditor-0.3.png",
+        path: "/projects/ouncebt/PresetEditor-0.3.webp",
         description: "Preset Editor v0.3",
       },
       {
-        path: "/projects/ouncebt/CompactHomepage-0.3.png",
+        path: "/projects/ouncebt/CompactHomepage-0.3.webp",
         description: "Compact Homepage v0.3",
       },
       {
-        path: "/projects/ouncebt/Homepage-0.2.png",
+        path: "/projects/ouncebt/Homepage-0.2.webp",
         description: "Homepage v0.2",
       },
       {
-        path: "/projects/ouncebt/AppearanceEditor-0.2.png",
+        path: "/projects/ouncebt/AppearanceEditor-0.2.webp",
         description: "Appearence Editor v0.2",
       },
       {
-        path: "/projects/ouncebt/PresetEditor-0.2.png",
+        path: "/projects/ouncebt/PresetEditor-0.2.webp",
         description: "Preset Editor v0.2",
       },
       {
-        path: "/projects/ouncebt/CompactHomepage-0.2.png",
+        path: "/projects/ouncebt/CompactHomepage-0.2.webp",
         description: "Compact Homepage v0.2",
       },
     ],
@@ -171,19 +171,19 @@ export const projects: ProjectTypes[] = [
     `,
     images: [
       {
-        path: "/projects/hacomponents/components_light.png",
+        path: "/projects/hacomponents/components_light.webp",
         description: "Components",
       },
     ],
     images_dark: [
       {
-        path: "/projects/hacomponents/homepage_dark.png",
+        path: "/projects/hacomponents/homepage_dark.webp",
         description: "Homepage",
       },
     ],
     images_light: [
       {
-        path: "/projects/hacomponents/homepage_light.png",
+        path: "/projects/hacomponents/homepage_light.webp",
         description: "Homepage",
       },
     ],
@@ -201,7 +201,7 @@ export const projects: ProjectTypes[] = [
     `,
     images: [
       {
-        path: "/projects/opfs-browser/opfs-browser-screenshot.png",
+        path: "/projects/opfs-browser/opfs-browser-screenshot.webp",
         description: "Extension Preview",
       },
     ],
@@ -226,21 +226,21 @@ export const projects: ProjectTypes[] = [
       "Subtext is an easy to use subtitling app, which allows an user to utilise AI models to generate subtitles entirely on device.",
     images_dark: [
       {
-        path: "/projects/subtextapp/ScreenshotDark.png",
+        path: "/projects/subtextapp/ScreenshotDark.webp",
         description: "App",
       },
       {
-        path: "/projects/subtextapp/SiteDark.png",
+        path: "/projects/subtextapp/SiteDark.webp",
         description: "Website",
       },
     ],
     images_light: [
       {
-        path: "/projects/subtextapp/ScreenshotLight.png",
+        path: "/projects/subtextapp/ScreenshotLight.webp",
         description: "App",
       },
       {
-        path: "/projects/subtextapp/SiteLight.png",
+        path: "/projects/subtextapp/SiteLight.webp",
         description: "Website",
       },
     ],
@@ -257,61 +257,61 @@ export const projects: ProjectTypes[] = [
       "This very website you are on right now! This website is built using Next.JS and TailwindCSS. The gallery shows the final v2 design, followed by the original v1 design.",
     images_dark: [
       {
-        path: "/projects/portfolio/v2/home_dark.png",
+        path: "/projects/portfolio/v2/home_dark.webp",
         description: "Homepage (v2)",
       },
       {
-        path: "/projects/portfolio/v2/projects_dark.png",
+        path: "/projects/portfolio/v2/projects_dark.webp",
         description: "Projects (v2)",
       },
       {
-        path: "/projects/portfolio/v2/mobile_dark.png",
+        path: "/projects/portfolio/v2/mobile_dark.webp",
         description: "Mobile (v2)",
       },
       {
-        path: "/projects/portfolio/v1/home_dark.png",
+        path: "/projects/portfolio/v1/home_dark.webp",
         description: "Homepage (v1)",
       },
       {
-        path: "/projects/portfolio/v1/blog_dark.png",
+        path: "/projects/portfolio/v1/blog_dark.webp",
         description: "Blog (v1)",
       },
       {
-        path: "/projects/portfolio/v1/projects_dark.png",
+        path: "/projects/portfolio/v1/projects_dark.webp",
         description: "Projects (v1)",
       },
       {
-        path: "/projects/portfolio/v1/mobile_dark.png",
+        path: "/projects/portfolio/v1/mobile_dark.webp",
         description: "Mobile (v1)",
       },
     ],
     images_light: [
       {
-        path: "/projects/portfolio/v2/home_light.png",
+        path: "/projects/portfolio/v2/home_light.webp",
         description: "Homepage (v2)",
       },
       {
-        path: "/projects/portfolio/v2/projects_light.png",
+        path: "/projects/portfolio/v2/projects_light.webp",
         description: "Projects (v2)",
       },
       {
-        path: "/projects/portfolio/v2/mobile_light.png",
+        path: "/projects/portfolio/v2/mobile_light.webp",
         description: "Mobile (v2)",
       },
       {
-        path: "/projects/portfolio/v1/home_light.png",
+        path: "/projects/portfolio/v1/home_light.webp",
         description: "Homepage (v1)",
       },
       {
-        path: "/projects/portfolio/v1/blog_light.png",
+        path: "/projects/portfolio/v1/blog_light.webp",
         description: "Blog (v1)",
       },
       {
-        path: "/projects/portfolio/v1/projects_light.png",
+        path: "/projects/portfolio/v1/projects_light.webp",
         description: "Projects (v1)",
       },
       {
-        path: "/projects/portfolio/v1/mobile_light.png",
+        path: "/projects/portfolio/v1/mobile_light.webp",
         description: "Mobile (v1)",
       },
     ],
@@ -360,13 +360,13 @@ export const projects: ProjectTypes[] = [
       The project is primarily designed for client-side use, heavily utilising the Origin Private File System (OPFS).`,
     images_dark: [
       {
-        path: "/projects/inkproof/inkproof_editor_dark.png",
+        path: "/projects/inkproof/inkproof_editor_dark.webp",
         description: "Editor",
       },
     ],
     images_light: [
       {
-        path: "/projects/inkproof/inkproof_editor_light.png",
+        path: "/projects/inkproof/inkproof_editor_light.webp",
         description: "Editor",
       },
     ],
@@ -394,12 +394,12 @@ export const projects: ProjectTypes[] = [
       },
     ],
     images_light: [
-      { path: "/projects/ryzensubtitles/simple_light.png" },
-      { path: "/projects/ryzensubtitles/complex_light.png" },
+      { path: "/projects/ryzensubtitles/simple_light.webp" },
+      { path: "/projects/ryzensubtitles/complex_light.webp" },
     ],
     images_dark: [
-      { path: "/projects/ryzensubtitles/simple_dark.png" },
-      { path: "/projects/ryzensubtitles/complex_dark.png" },
+      { path: "/projects/ryzensubtitles/simple_dark.webp" },
+      { path: "/projects/ryzensubtitles/complex_dark.webp" },
     ],
     cert: "https://utfs.io/f/NQ2gjwtsCGtKCqzKLe2jLhGCvurfiFms5UkNDxORWnd0pSE1",
   },
@@ -429,19 +429,19 @@ export const projects: ProjectTypes[] = [
     download:
       "https://github.com/uoa-compsci399-s2-2023/capstone-project-team-34-code-critters/releases/tag/v1.2.4",
     images_light: [
-      { path: "/projects/codecritters/codecritters_light.png" },
-      { path: "/projects/codecritters/codecritters_upload_light.png" },
-      { path: "/projects/codecritters/codecritters_predictions_light.png" },
+      { path: "/projects/codecritters/codecritters_light.webp" },
+      { path: "/projects/codecritters/codecritters_upload_light.webp" },
+      { path: "/projects/codecritters/codecritters_predictions_light.webp" },
       {
-        path: "/projects/codecritters/codecritters_predictions_about_light.png",
+        path: "/projects/codecritters/codecritters_predictions_about_light.webp",
       },
     ],
     images_dark: [
-      { path: "/projects/codecritters/codecritters_dark.png" },
-      { path: "/projects/codecritters/codecritters_upload_dark.png" },
-      { path: "/projects/codecritters/codecritters_predictions_dark.png" },
+      { path: "/projects/codecritters/codecritters_dark.webp" },
+      { path: "/projects/codecritters/codecritters_upload_dark.webp" },
+      { path: "/projects/codecritters/codecritters_predictions_dark.webp" },
       {
-        path: "/projects/codecritters/codecritters_predictions_about_dark.png",
+        path: "/projects/codecritters/codecritters_predictions_about_dark.webp",
       },
     ],
   },
@@ -460,7 +460,7 @@ export const projects: ProjectTypes[] = [
       "https://github.com/uoa-compsci399-s2-2023/capstone-project-team-34-code-critters-flutterapp/releases/tag/v1.0.0",
     images: [
       { path: "/projects/codecrittersapp/codecrittersapp.jpg" },
-      { path: "/projects/codecrittersapp/codecrittersapp_prediction.png" },
+      { path: "/projects/codecrittersapp/codecrittersapp_prediction.webp" },
     ],
   },
   {
@@ -486,8 +486,8 @@ export const projects: ProjectTypes[] = [
     github: "https://github.com/jchu634/loopy-desktop",
     download: "https://github.com/jchu634/loopy-desktop/releases/tag/v1.2.1",
     images: [
-      { path: "/projects/loopy/Loopy.png" },
-      { path: "/projects/loopy/loopy_example.png" },
+      { path: "/projects/loopy/Loopy.webp" },
+      { path: "/projects/loopy/loopy_example.webp" },
     ],
     videos: [{ path: "/projects/loopy/loopy_output.mp4" }],
   },
@@ -502,7 +502,7 @@ export const projects: ProjectTypes[] = [
       "This game has a playable windows build and a webGL build which can be played in your browser through the link below",
     github: "https://github.com/jchu634/fakman",
     website: "/projects/games/Fakman",
-    images: [{ path: "/projects/fakman/Fakman.png" }],
+    images: [{ path: "/projects/fakman/Fakman.webp" }],
   },
   {
     name: "Brookshear Machine Simulator",

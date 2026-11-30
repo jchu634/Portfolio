@@ -37,7 +37,7 @@ export default function SideNav() {
           className="bg-transparent text-white"
         >
           <Image
-            src="/bigfavicon.png"
+            src="/bigfavicon.webp"
             alt="Profile Picture"
             width={50}
             height={50}
@@ -99,7 +99,7 @@ export default function SideNav() {
           className="bg-transparent text-white"
         >
           <Image
-            src="/LinkedIn-White.png"
+            src="/LinkedIn-White.webp"
             alt="linkedIn Profile Link"
             width={50}
             height={50}

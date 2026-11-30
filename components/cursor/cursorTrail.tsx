@@ -140,7 +140,7 @@ function CursorTrailWithGif() {
       ))}
 
       <Image
-        src="/pacman.gif"
+        src="/pacman.webp"
         width={40}
         height={40}
         alt="Following GIF"

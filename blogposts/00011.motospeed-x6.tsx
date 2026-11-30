@@ -76,7 +76,7 @@ export default function Post() {
           </CodeBlock>
           Now taking a look at the HID communication packets.
           <FigureWithCaption
-            src={"/blogs/11/packets.png"}
+            src={"/blogs/11/packets.webp"}
             aspectRatio={"aspect-4/3"}
             className="not-prose block"
             figureWidth="w-150"
@@ -89,7 +89,7 @@ export default function Post() {
           <br />
           Whats left is a a small amount of packets.
           <FigureWithCaption
-            src={"/blogs/11/packets_filtered.png"}
+            src={"/blogs/11/packets_filtered.webp"}
             aspectRatio={"aspect-4/3"}
             className="not-prose block"
             figureWidth="w-150"
